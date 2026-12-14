@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables (JANGAN push ke repo public)
+.env
+**/.env
+*.local
+**/*.local
+
+# Build & logs
+dist/
+**/dist/
+dist-ssr/
+logs/
+*.log
+npm-debug.log*
+
+# Editor & OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+
+# Agent runtime hooks
+.github/modernize/
+**/.github/modernize/
